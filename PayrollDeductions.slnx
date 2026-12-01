@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PayrollDeductions.Tests/PayrollDeductions.Tests.csproj" />
+  <Project Path="PayrollDeductions.Web/PayrollDeductions.Web.csproj" />
+</Solution>
