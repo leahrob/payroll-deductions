@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using PayrollDeductions.Web.Data;
+using PayrollDeductions.Web.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -8,6 +9,10 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.Configure<PayrollRates>(builder.Configuration.GetSection("PayrollRates"));
+builder.Services.AddScoped<PayrollCalculator>();
+
 
 var app = builder.Build();
 
